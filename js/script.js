@@ -3,7 +3,7 @@
 /* ========== 1 Daten ========== */
 
 /* Datenabruf: live aus der API, bei einem Ausfall aus dem gespeicherten Stand (SNAPSHOT). */
-const API = 'https://im3.esabusev.myhostpoint.ch/etl/unload.php?';
+const API = 'etl/unload.php?';
 
 async function lade(query, key) {
     try {
