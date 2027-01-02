@@ -157,7 +157,7 @@ const $$ = (selektor) => document.querySelectorAll(selektor);
 
 document.documentElement.classList.add('js');
 
-/* Einstieg: 100 Punkte, zuerst Lehre (rot), dann Allgemeinbildung (blau) */
+/* Einstieg: 100 Punkte, zuerst Lehre (violett), dann Allgemeinbildung (blau) */
 $('#schwarm').innerHTML = Array.from(
     { length: 100 },
     (_, i) => `<i style="transition-delay:${i * 9}ms,0s,0s"></i>`,
@@ -185,7 +185,7 @@ function zeigeAntwort() {
     const texte = {
         lehre: [
             `${lehre} von 100`,
-            `Schweizer Lernenden machten im Schuljahr ${schuljahr} eine Lehre (rote Punkte).`,
+            `Schweizer Lernenden machten im Schuljahr ${schuljahr} eine Lehre (violette Punkte).`,
         ],
         schule: [
             `${schule} von 100`,
@@ -193,7 +193,7 @@ function zeigeAntwort() {
         ],
         offen: [
             `${lehre} : ${schule}`,
-            `Lehre (rot) zu Allgemeinbildung (blau) bei Schweizer Lernenden im Schuljahr ${schuljahr}.`,
+            `Lehre (violett) zu Allgemeinbildung (blau) bei Schweizer Lernenden im Schuljahr ${schuljahr}.`,
         ],
     };
     $('#zeit').textContent = `Gegenwart: Schuljahr ${schuljahr}`;

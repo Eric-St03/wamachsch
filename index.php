@@ -41,7 +41,7 @@
         <div class="wahl">
             <button value="lehre">Lehre</button>
             <button value="schule">Gymi oder Kanti</button>
-            <button value="offen">Weiss ned</button>
+            <button value="offen">Weiss nid</button>
         </div>
 
         <div class="antwort">
