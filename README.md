@@ -1,23 +1,28 @@
-# Dokumentation
+# Wa machsch? | Dokumentation
+Auf dieser Website wird die Situation rund um Lehrstellen in der Schweiz beleuchtet. Die Berufslehre hat hierzulande einen schweren Stand, die Anzahl Lehreintritte stagniert gegenüber der wachsenden Bevölkerung.
+In unserer Story stehen drei Protagonist:innen im Vordergrund, je eine Person aus der Vergangenheit, der Gegenwart und der Zukunft. Aus ihrer Sicht präsentieren wir verschiedene Aspekte, die in der aktuellen Situation besonders auffallen, und erzählen so ihre ganz persönliche Geschichte.
 
-!!!Foto des Marktstandes, Screenshot der Website (Mobile und Desktop)!!!
+**Zur Website: [wamachsch.e-st.ch](https://wamachsch.e-st.ch)**
+
+| Damals |
+| :-------------------------: |
+| ![Desktop](img/desktop.jpg) |
+
+| Heute |  Zukunft |
+| :-------------------------:|:-------------------------: |
+| ![Image 1](img/mobile-2.jpg) | ![Image 2](img/mobile.jpg) |
+
+
 
 ## Team
 
-Backend:
+  |  |  |
+  | :--- | :--- |
+  | **Frontend** | **Backend** |
+  | - Céline Joss | - Eric Studer |
+  | - Kalid Engel | - Jonas Schönenberger |
 
-- Eric Studer
-- Jonas Schönenberger
 
-Frontend:
-
-- Céline Joss
-- Kalid Engel
-
-## Kurzbeschreibung
-
-Auf dieser Website wird die Situation rund um Lehrstellen in der Schweiz beleuchtet. Die Berufslehre hat hierzulande einen schweren Stand, die Anzahl Lehreintritte stagniert gegenüber der wachsenden Bevölkerung.
-In unserer Story stehen drei Protagonist:innen im Vordergrund, je eine Person aus der Vergangenheit, der Gegenwart und der Zukunft. Aus ihrer Sicht präsentieren wir verschiedene Aspekte, die in der aktuellen Situation besonders auffallen, und erzählen so ihre ganz persönliche Geschichte.
 
 ## Schwierigkeiten
 
@@ -37,11 +42,17 @@ Wir haben im Laufe dieses Kurses gelernt, wie Datenbanken mit Tabellen arbeiten 
 
 In Zukunft würden wir von Anfang an Prototypen mit KI erstellen, damit wir diese schneller bearbeiten und testen können. Es braucht dennoch menschliche Intervention in gewissen Bereichen, aber für schnelle Darstellungen ist das super geeignet.
 
+| Marktstand |
+| :-------------------------: |
+| ![Marktstand](img/marktstand.gif) |
+
 ## Benutzte Ressourcen
 
-Als Hauptressource dienten die Unterrichtsmaterialien auf Moodle. Für die Erstellung der Grafiken verwendete das Frontend-Team das Open-Source-Projekt Chart.js (https://www.chartjs.org/)
+Als Hauptressource dienten die Unterrichtsmaterialien auf Moodle. Für die Erstellung der Grafiken verwendete das Frontend-Team das Open-Source-Projekt [Chart.js](https://www.chartjs.org/)
 
 Beide Teams verwendeten zudem in Teilen künstliche Intelligenz als Hilfsmittel:
-• Backend: bei Verständnisfragen und technischen Problemen; am Ende wurde der Code mithilfe von KI gesäubert
+• Backend: bei Verständnisfragen und technischen Problemen; am Ende wurde der Code mithilfe von KI überprüft.
 • Frontend: ?
 • Für die Ausarbeitung der Story sowie das Schreiben der Texte wurde keine KI verwendet.
+
+Alle Daten stammen vom BFS | Bundesamt für Statistik. Der erhobene Zeitraum beläuft sich auf 2010-2025 inkl. Prognose bis 2033/35.
