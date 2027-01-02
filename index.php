@@ -23,7 +23,7 @@
         <img src="img/persona_future.svg" alt="Portrait von Xeno">
     </div>
     <a class="weiter" href="#start">
-        <img src="../../wamachsch/img/pfeil-unten.svg" alt="Weiter">
+        <img src="img/pfeil-unten.svg" alt="Weiter">
     </a>
 </section>
 
@@ -324,7 +324,7 @@
 </main>
 
 <a id="zumstart" href="#cover" title="Zum Start">
-    <img src="../../wamachsch/img/pfeil-oben.svg" alt="Zum Seitenanfang">
+    <img src="img/pfeil-oben.svg" alt="Zum Seitenanfang">
 </a>
 <footer><a href="impressum.php">Impressum</a></footer>
 <script src="js/script.js"></script>
